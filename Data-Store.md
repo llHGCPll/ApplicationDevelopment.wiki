@@ -104,7 +104,7 @@ questionArrayList.add(question);
 
 ## Data Query
 
-```
+``` java
     public List<Question> getAllQuestions(String quiz){
 
  // TODO: Create the query
